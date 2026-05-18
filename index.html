@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Employees Directory</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="page">
+    <header class="hero">
+      <div class="hero__text">
+        <p class="eyebrow">HR Directory</p>
+        <h1>Employees</h1>
+        <p class="subhead">Browse the full roster pulled live from the API.</p>
+      </div>
+      <div class="hero__stats" id="stats">Loading data...</div>
+    </header>
+
+    <section class="panel">
+      <div class="panel__controls">
+        <label class="search">
+          <span class="search__label">Search</span>
+          <input id="searchInput" type="search" placeholder="Name, email, job title..." />
+        </label>
+        <button id="refreshBtn" class="ghost">Refresh</button>
+      </div>
+
+      <div id="state" class="state">Fetching employees...</div>
+
+      <div class="table-wrap" id="tableWrap" hidden>
+        <table class="table">
+          <thead>
+            <tr>
+              <th>Employee</th>
+              <th>Job</th>
+              <th>Department</th>
+              <th>Manager</th>
+              <th>Pay</th>
+            </tr>
+          </thead>
+          <tbody id="tableBody"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
